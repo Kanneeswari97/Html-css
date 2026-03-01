@@ -1,0 +1,6 @@
+h1{
+    border-style: solid;
+    border-width: 10px 15px;
+    border-color: blueviolet black green black;
+    border-radius: 5px 0px;
+}

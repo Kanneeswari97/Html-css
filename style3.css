@@ -1,0 +1,41 @@
+.purple{ 
+    position: relative;
+    top:90px;
+           height: 200px;
+           width:200px;
+           color: rgb(253,250,250);
+           font-size: 1.5rem;
+           padding:10px;
+           background-color: purple;
+        }
+        .cyan{
+            position: static;
+height: 200px;
+           width:200px;
+           color: rgb(25,5,5);
+           font-size: 1.5rem;
+           padding:10px;
+           background-color: cyan;
+        }
+        .blue{
+            position:absolute;
+            right: 50px;
+                   height: 200px;
+           width:200px;
+           color: rgb(23,20,250);
+           font-size: 1.5rem;
+           padding:10px;
+           background-color: purple;
+        }
+        .green{
+            position: sticky;
+            left: 10px;
+
+height: 200px;
+           width:200px;
+           color: #05ef7e;
+           font-size: 1.5rem;
+           padding:10px;
+           background-color: cyan;
+        }
+        

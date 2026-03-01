@@ -1,0 +1,15 @@
+ul{
+    width: 900;
+    height: 50px;
+    margin:auto;
+    background-color: greenyellow;
+    border:10px solid rgb(224, 145, 145);
+}
+ul li{
+    padding: 15px;
+    display: inline-block;
+    list-style-type: none;
+    color: black;
+    font-size:18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

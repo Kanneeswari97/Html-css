@@ -1,0 +1,28 @@
+body{
+    background-image: url("C:/Users/ADMI/Pictures/Saved Pictures/website.jpg");
+    background-repeat: repeat-x;
+    background-color: goldenrod;
+}
+h5{
+    color: blue;
+}
+h2{
+    color: aquamarine;
+    font-size: large;
+    font-style: italic;
+    background-color: darkgoldenrod;
+}
+p{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;  
+}
+#welcome{
+    color: chartreuse;
+    background-color: azure;
+}
+a.basic{
+    color: chocolate;
+}
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+

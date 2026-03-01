@@ -1,0 +1,30 @@
+
+body{
+    background-color: lightskyblue;
+}
+ul{
+    list-style-type: none;
+     margin: 0px;
+    padding: 0px;
+    border: black;
+    
+    
+   
+}
+ li{
+    display: inline;
+ }   
+    
+li a{
+    display: block;
+    padding: 10px 100px;
+    text-decoration: none;
+    color: #000;
+    background-color:aquamarine;
+    float: left;
+}
+li a:hover{
+    background-color: blue;
+    color: aliceblue;
+
+}

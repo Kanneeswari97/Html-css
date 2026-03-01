@@ -1,0 +1,34 @@
+body{
+    background: gray;
+}
+#heading{
+    background-color: #c22fe6;
+    
+}
+h5{
+    color:aqua;
+}
+
+p{
+    font-size: large;
+}
+
+#welcome {
+       color: blue;
+}
+
+a.text{
+    color:cadetblue;
+}
+h5,p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/*
+simple selector types
+-Tags selector
+-id selector
+-class selector/tag+class
+universal selector
+
+*/

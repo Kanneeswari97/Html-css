@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        th,td{
+            padding: 10% ;
+            width:150px;
+        }
+        table,tr,td,th{
+            border: 2px double grey;
+        }
+        thead{
+        background-color: rgb(176, 175, 174);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+    
+        form{
+            margin:5%;
+            box-shadow: 0px 0px 1px 2px grey;
+            padding:5%;
+        }
+        .form-cont {
+            padding:1%
+        }
+    .form-cont> label{
+            display: inline-block;
+        min-width: 200px;
+    }
+    .form-cont >input{
+           padding: 1%;
+    min-width: 269px;
+    border-radius: 3%;
+        }
+        .gen_cont input{
+       min-width: 69px;
+        }
+        .gen-cont label{
+            display: inline-block;
+        min-width: 100px;
+    }
+    footer{
+        border: 20px;
+    }
+    </style>
+</head>
+<body>
+<header></header>
+    <table>
+        <thead>
+            <th>name</th>
+            <th>age</th>
+            <th>qualification</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>rajan</td>
+                <td>24</td>
+                <td>BE</td>
+            </tr>
+            
+            <tr>
+                <td>rajan</td>
+                <td>24</td>
+                <td>BE</td>
+            </tr>
+        </tbody>
+    </table>
+    <form>
+        <div class="form-cont">
+            <label>First Name</label> <input type="text">
+        </div>
+         <div class="form-cont">
+            <label>last Name</label> <input type="text">
+        </div>
+         <div class="form-cont">
+            <label>Mobile Number</label> <input type="text">
+        </div>
+         <div class="form-cont">
+            <label>Gender</label> 
+            <div class="gen_cont">
+                <label >Male</label><input type="radio" name="gender" value="male">
+                <label >FeMale</label><input type="radio" name="gender" value="female">
+                <label >Other</label><input type="radio" name="gender" value="other">
+            </div>
+        </div>
+    </form>
+    <footer id="contact">
+            <p>
+                2026 |Email:info.Studenttime.com| Mobile no:6794567788
+            </p>
+
+        </footer>
+    
+</body>
+</html>
